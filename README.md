@@ -27,68 +27,29 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-* **[Antaris](https://antaris.space/)**
-  Cloud-based software platform for satellite design, mission operations and spacecraft lifecycle management, with a focus on software-defined satellite missions and digital engineering workflows.
-
-* **[GMV COSMOS](https://www.gmv.com/)**
-  Professional mission-control and ground-segment software ecosystem from GMV supporting spacecraft monitoring, commanding, automation and operational procedures.
-
-* **[Orbit Logic](https://www.orbitlogic.com/)**
-  Mission planning and scheduling software for satellites, constellations and ground systems, including contact planning, resource optimization and operational scheduling.
-
-* **[Kratos Defense & Security Solutions](https://www.kratosdefense.com/)**
-  Provides satellite ground systems, communications infrastructure, space-domain technologies and mission-support solutions for government and commercial space operations.
-
-* **[Open Cosmos](https://open-cosmos.com/)**
-  End-to-end satellite mission company providing spacecraft, mission design, operations and data services for commercial and institutional customers.
-
-* **[Leaf Space](https://leaf.space/)**
-  Ground-segment-as-a-service provider offering satellite operators access to distributed ground-station infrastructure and mission communication services.
-
-* **[Exotrail](https://www.exotrail.com/)**
-  Space mobility and mission-operations company providing mission design, space logistics, orbital transfer and satellite operations technologies.
-
-* **[Slingshot Aerospace](https://slingshotaerospace.com/)**
-  Space-domain awareness and mission-operations technology provider supporting orbital intelligence, satellite tracking and operational decision-making.
-
-* **[Ansys STK](https://www.ansys.com/products/missions/ansys-stk)**
-  Widely used commercial space mission analysis and operations platform for orbit analysis, satellite communications, access calculations, visualization and mission design.
-
-* **[AIKO](https://aikospace.com/)**
-  European space-software company developing AI-enabled spacecraft mission operations and automation technologies.
-
-* **[Kubos](https://www.kubos.com/)**
-  Software platform for satellite missions focused on spacecraft software, ground systems and mission operations infrastructure.
-
-* **[RHEA Group](https://www.rheagroup.com/)**
-  Provides space systems engineering, ground-segment, mission operations, cybersecurity and operational support technologies.
-
-* **[Spacebel](https://www.spacebel.com/)**
-  Space software and ground-segment company supporting mission control, satellite operations, data systems and space engineering.
-
-* **[SSC Space](https://sscspace.com/)**
-  Satellite operations and ground-station services provider supporting spacecraft control, communications and mission operations.
-
-* **[KSAT](https://www.ksat.no/)**
-  Ground-station and satellite services provider offering global ground-network access, mission communications and data services.
-
-* **[AWS Ground Station](https://aws.amazon.com/ground-station/)**
-  Managed cloud-based satellite ground-station service providing access to global ground infrastructure through AWS.
-
-* **[Microsoft Azure Orbital Ground Station](https://azure.microsoft.com/)**
-  Cloud-integrated satellite communications and ground-station services for connecting space assets with cloud workloads.
-
-* **[RBC Signals](https://rbcsignals.com/)**
-  Ground-station-as-a-service platform providing satellite operators access to distributed antenna infrastructure.
-
-* **[Infostellar StellarStation](https://infostellar.net/)**
-  Satellite ground-segment platform connecting spacecraft operators with shared ground-station infrastructure.
-
-* **[Atlas Space Operations](https://atlasground.com/)**
-  Ground communications and mission-support provider offering satellite operators access to distributed ground infrastructure.
-
-* **[COMSAT](https://comsat.com/)**
-  Satellite communications and ground infrastructure provider supporting mission connectivity and operational communications.
+| Platform | Overview | Pricing (Starting Tier) | Free Tier Limits / Free Trial |
+| :--- | :--- | :--- | :--- |
+| **[Antaris](https://antaris.space/)** | Cloud-based software platform for satellite design, TrueTwin™ digital twin simulation, SatOS™ flight software, and spacecraft lifecycle operations. | From **$5,000/month** (entry-level digital twin simulation & mission ops package for single satellite mission). | **14-day free trial** upon demo approval (limited to 1 simulated satellite model, virtual hardware-in-the-loop testbed, and up to 2 team seats). |
+| **[GMV COSMOS](https://www.gmv.com/)** | Mission-control and ground-segment software ecosystem (hifly®, FocusSuite®) supporting spacecraft monitoring, commanding, automation, and flight dynamics. | From **€40,000/year** (single-spacecraft ground segment & TT&C control station license). | **30-day evaluation trial** on request for qualified aerospace operators (full base module access for 1 simulated satellite configuration). |
+| **[Orbit Logic](https://www.orbitlogic.com/)** | Mission planning, contact planning, and operational scheduling software (STK Scheduler, Order Logic, SpyMeSat mobile imagery tasking). | From **$9.99/image** for archived satellite imagery ($375/task for new tasking on SpyMeSat); STK Scheduler add-on from **$6,500/year** per seat. | **Free Forever plan** on SpyMeSat mobile app (free real-time satellite overflight tracking & pass notifications); **14-day evaluation trial** for STK Scheduler (1 full-feature evaluation seat). |
+| **[Kratos Defense & Security Solutions](https://www.kratosdefense.com/)** | Virtualized satellite ground systems, space-domain awareness, and software-defined mission solutions (OpenSpace Platform, quantumCMD, EPOCH IPS). | From **$50,000/year** (entry-level quantumCMD software package and virtual modem/baseband processing license). | **30-day proof-of-concept trial** upon enterprise qualification (access limited to 1 simulated satellite RF link and virtual modem sandbox). |
+| **[Open Cosmos](https://open-cosmos.com/)** | End-to-end satellite mission services, Earth observation marketplace (DataCosmos), and orbital mission management (OpenOrbit). | From **€250/month** per user seat for DataCosmos analytics access; OpenOrbit mission services from **£500,000** for end-to-end mission design/management. | **14-day free trial** on DataCosmos (up to 5 satellite data archive queries and preview-resolution sample downloads) + free initial mission feasibility assessment. |
+| **[Leaf Space](https://leaf.space/)** | Ground Segment as a Service (GSaaS) offering distributed ground-station network access (Leaf Line shared network and Leaf Key dedicated dishes). | From **$3.00/minute** (pay-as-you-go antenna tracking time with no minimum monthly commitment on Leaf Line UHF/S/X-band). | **14-day sandbox trial** (includes full scheduling API testbed access and 1 complimentary test RF compatibility pass up to 15 minutes). |
+| **[Exotrail](https://www.exotrail.com/)** | Space mobility, mission design (ExoOPS™ - Mission), and constellation operations software (ExoOPS™ - Operations). | From **€12,000/year** (~€1,000/month billed annually per user seat for ExoOPS™ Mission design module). | **14-day full-featured free trial** following technical demo (limited to 1 user seat and up to 2 orbital simulation projects). |
+| **[Slingshot Aerospace](https://slingshotaerospace.com/)** | Space situational awareness, orbital intelligence, and satellite collision avoidance coordination (Slingshot Beacon, Slingshot Vantage). | From **$0** (Slingshot Beacon standard tier); enterprise SSA analytics (Slingshot Vantage) starting at **$25,000/year**. | **Free Forever plan** on Slingshot Beacon for verified satellite operators (unlimited conjunction notifications, bilateral operator messaging, and orbital data sharing for registered spacecraft). |
+| **[Ansys STK](https://www.ansys.com/products/missions/ansys-stk)** | Space mission analysis, orbit propagation, astrodynamics, RF link analysis, and satellite communications visualization platform. | From **$4,500/year** (commercial annual subscription per named user seat for STK Pro; perpetual licenses from ~$12,000). | **Free Forever plan** (STK Free basic tier with core 2D/3D orbit propagation and access calculations); **14-day free trial** for STK Pro (full access to all non-ITAR advanced modules). |
+| **[AIKO](https://aikospace.com/)** | AI-driven autonomous space mission operations, telemetry anomaly detection, and onboard autonomy software (orbital_OLIVER, AI-eXpress). | From **€35,000/year** (AI-assisted ground telemetry processing and autonomous operations software package per satellite). | **30-day proof-of-concept trial** upon technical evaluation agreement (limited to 1 virtualized satellite telemetry stream and offline anomaly test datasets). |
+| **[Kubos](https://www.kubos.com/)** | Cloud-native satellite mission operations software (Major Tom) and spacecraft ground/flight integration infrastructure. | From **$2,500/month** (~$30,000/year per active spacecraft for Major Tom cloud mission operations). | **30-day sandbox trial** (full access to Major Tom web UI and API connected to 1 simulated satellite telemetry feed). |
+| **[RHEA Group](https://www.rheagroup.com/)** | Space systems engineering, operational procedure management (MOIS), and concurrent design infrastructure (CDP4-COMET). | From **€6,000/year** (CDP4-COMET small team server license; MOIS operational procedure software from **€40,000/year** per control center). | **30-day evaluation trial** on request (limited to 2 concurrent engineering user seats and 1 mission design workspace). |
+| **[Spacebel](https://www.spacebel.com/)** | Turnkey ground segment infrastructure, mission control software, and satellite simulation testbenches. | From **€30,000/year** (ground segment software modules and testbench simulator license per mission). | **30-day testbed evaluation license** upon partner qualification (limited to 1 simulated spacecraft interface and test telemetry pipeline). |
+| **[SSC Space](https://sscspace.com/)** | Swedish Space Corporation global ground network services (SSC Infinity), telemetry tracking, and satellite operations. | From **$250 per satellite pass** (or ~$18/minute for standard S/X-band pass tracking on the global antenna network). | **14-day evaluation trial** on SSC Infinity portal/API (includes pass schedule simulation and 1 complimentary test calibration pass). |
+| **[KSAT](https://www.ksat.no/)** | Global ground station network and data services for smallsats and large constellations (KSATlite polar & mid-latitude network). | From **$180 per 10-minute pass** (~$18/minute pay-as-you-go rate for KSATlite S/X-band smallsat contacts). | **14-day API test access** (includes mission pass scheduling simulations and 1 pre-launch RF compatibility test session). |
+| **[AWS Ground Station](https://aws.amazon.com/ground-station/)** | Fully managed cloud ground station service enabling direct downlink/uplink of satellite data to AWS cloud workloads. | From **$3.00/minute** (Narrowband On-Demand; Wideband On-Demand at **$10.00/minute**; reserved rates discounted to ~$1.50/min with 12-month commitment). | **30-day AWS Free Trial** ($200 credits on new accounts applicable to cloud resources) + AWS Free Tier (100 free test API configuration/metadata requests per month; antenna tracking billed at per-minute rates). |
+| **[Microsoft Azure Orbital Ground Station](https://azure.microsoft.com/)** | Cloud-integrated satellite ground station as a service connecting space assets directly to Azure virtual networks. | From **$3.00/minute** (~$18.00 per standard 6-minute pass for contact scheduling and software-defined radio processing). | **30-day Azure Free Trial** with **$200 in free credits** (usable across Azure Orbital contact minutes and integrated Azure storage/compute resources). |
+| **[RBC Signals](https://rbcsignals.com/)** | Global multi-frequency ground station network as a service (GSaaS) offering shared and dedicated antenna apertures. | From **$200 per 10-minute pass** (~$20/minute for UHF/S-band tracking; monthly multi-pass subscription bundles from **$1,500/month**). | **14-day API sandbox and portal access** (includes pass scheduling simulation and 1 complimentary RF compatibility testing pass). |
+| **[Infostellar StellarStation](https://infostellar.net/)** | Cloud-based ground segment aggregation network and antenna sharing platform for satellite operators. | From **$2.70/minute** (pay-as-you-go UHF TT&C; subscription plan at **$3,000/month** for 40 minutes daily contact time). | **14-day sandbox trial** (full access to StellarStation web UI/API with up to 3 simulated passes for telemetry pipeline testing). |
+| **[Atlas Space Operations](https://atlasground.com/)** | Automated cloud-based satellite communications and ground management software (Freedom Platform). | From **$1,500/month** (Freedom Platform base subscription) plus **$220 per pass** for shared antenna network access. | **14-day Freedom Platform demonstration access** (includes access to scheduling dashboard/API with simulated pass execution and telemetry feed emulation). |
+| **[COMSAT](https://comsat.com/)** | Commercial satellite communications, teleport facilities, and mission connectivity infrastructure. | From **$2,000/month** (standard teleport link connectivity and base gateway channel package). | **14-day technical link evaluation trial** (includes 1 customized mission link budget analysis and virtual teleport interface simulation). |
 
 ## Open-Source GitHub Projects
 
